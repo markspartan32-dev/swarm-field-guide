@@ -1,0 +1,402 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SWARM — A field guide to moving as one</title>
+  <meta name="description" content="An interactive field guide to collective intelligence. Play with a living flock, then meet the starlings, honeybees and fireflies that move as one.">
+  <meta name="theme-color" content="#07131b">
+  <meta property="og:title" content="SWARM — A field guide to moving as one">
+  <meta property="og:description" content="No leader. No plan. Just neighbours paying attention. Explore how simple rules turn a crowd into a collective mind.">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2307131b'/%3E%3Cpath d='M9 38c9-2.3 15.6-9.2 19.2-20.4 2.4 9 7.9 13.5 16 13.9-8.2 2.4-14.7 8-18.2 18.4-2.6-5.9-8.2-9.5-17-11.9Z' fill='%23ff6b3d'/%3E%3Ccircle cx='47' cy='18' r='4.2' fill='%23f4ecd9'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..900;1,9..144,300..900&family=IBM+Plex+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" id="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#top" aria-label="SWARM — back to top">
+        <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true">
+          <path d="M3 18.5c4.6-1.2 8-4.7 9.8-10.5 1.2 4.6 4 6.9 8.2 7.1-4.2 1.2-7.5 4.1-9.3 9.4-1.3-3-4.2-4.8-8.7-6Z" fill="currentColor"/>
+          <circle cx="25.5" cy="7" r="2" fill="currentColor"/>
+        </svg>
+        <span>swarm</span>
+      </a>
+      <nav class="primary-nav" aria-label="Primary">
+        <a href="#idea">The idea</a>
+        <a href="#rules">The rules</a>
+        <a href="#species">Species</a>
+        <a href="#notes">Field notes</a>
+      </nav>
+      <a class="header-cta" href="#rules">
+        <span class="header-cta-dot" aria-hidden="true"></span>
+        Run the flock
+      </a>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="hero-sky" aria-hidden="true"></div>
+      <div class="hero-sun" aria-hidden="true"></div>
+      <canvas id="hero-canvas" class="hero-canvas" aria-hidden="true"></canvas>
+
+      <div class="hero-inner">
+        <div class="hero-top">
+          <p class="eyebrow eyebrow-light">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            An interactive field guide · Issue 01
+          </p>
+          <p class="hero-taxonomy">Flocks · Colonies · Networks</p>
+        </div>
+
+        <h1 class="hero-title" id="hero-title">Swarm</h1>
+
+        <div class="hero-bottom">
+          <div class="hero-lead-wrap">
+            <p class="hero-lead">No leader. No plan. Just neighbours paying attention. Discover how a few simple rules turn a crowd into a collective mind.</p>
+            <div class="hero-actions">
+              <a class="btn btn-light" href="#rules">
+                Run the flock
+                <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M8 2.5v11M3.6 9.1 8 13.5l4.4-4.4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </a>
+              <a class="hero-link" href="#idea">Read the idea</a>
+            </div>
+          </div>
+          <div class="hero-aside">
+            <p class="hero-aside-title">A field guide to <em>moving as one.</em></p>
+            <p class="hero-cue">
+              <span class="cue-pointer">Move your pointer through the flock.</span>
+              <span class="cue-touch">Drag through the flock.</span>
+              <span class="cue-pulse" aria-hidden="true"></span>
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="ticker" aria-hidden="true">
+      <div class="ticker-track">
+        <div class="ticker-group">
+          <span>No leader</span><i class="star">✦</i>
+          <span>No blueprint</span><i class="star">✦</i>
+          <span>Local rules</span><i class="star">✦</i>
+          <span>Global order</span><i class="star">✦</i>
+          <span>Many minds</span><i class="star">✦</i>
+          <span>One motion</span><i class="star">✦</i>
+          <span>Pay attention</span><i class="star">✦</i>
+          <span>Move together</span><i class="star">✦</i>
+          <span>No leader</span><i class="star">✦</i>
+          <span>No blueprint</span><i class="star">✦</i>
+          <span>Local rules</span><i class="star">✦</i>
+          <span>Global order</span><i class="star">✦</i>
+        </div>
+        <div class="ticker-group">
+          <span>No leader</span><i class="star">✦</i>
+          <span>No blueprint</span><i class="star">✦</i>
+          <span>Local rules</span><i class="star">✦</i>
+          <span>Global order</span><i class="star">✦</i>
+          <span>Many minds</span><i class="star">✦</i>
+          <span>One motion</span><i class="star">✦</i>
+          <span>Pay attention</span><i class="star">✦</i>
+          <span>Move together</span><i class="star">✦</i>
+          <span>No leader</span><i class="star">✦</i>
+          <span>No blueprint</span><i class="star">✦</i>
+          <span>Local rules</span><i class="star">✦</i>
+          <span>Global order</span><i class="star">✦</i>
+        </div>
+      </div>
+    </div>
+
+    <section class="section idea" id="idea" aria-labelledby="idea-title">
+      <div class="wrap">
+        <div class="section-meta reveal">
+          <span class="section-tag"><span class="num">01</span> The idea</span>
+          <span class="side">Reading time · 3 minutes</span>
+        </div>
+
+        <div class="idea-grid">
+          <div class="idea-main">
+            <h2 class="display idea-title reveal" id="idea-title">No one is in charge. <em>Still, they move as one.</em></h2>
+            <p class="idea-body reveal" style="--delay: 90ms">Watch a flock of starlings fold across the evening sky. There is no conductor, no blueprint and no lead bird calling the turns. Each bird follows a few simple rules with its nearest neighbours — and the whole flock begins to behave like a single, restless mind.</p>
+            <p class="idea-body reveal" style="--delay: 160ms">Scientists call this <strong>emergence</strong>: complex order that grows from simple, local decisions. No one plans the pattern. The pattern plans itself.</p>
+          </div>
+
+          <aside class="idea-aside reveal" style="--delay: 120ms" aria-label="Key numbers">
+            <div class="stat">
+              <span class="stat-num">6–7</span>
+              <p class="stat-text">neighbours each starling keeps track of, however dense the flock becomes.</p>
+              <span class="stat-cite">Ballerini et al., PNAS, 2008</span>
+            </div>
+            <div class="stat">
+              <span class="stat-num">0</span>
+              <p class="stat-text">leaders needed to steer a murmuration.</p>
+              <span class="stat-cite">The whole flock decides</span>
+            </div>
+            <div class="stat">
+              <span class="stat-num">1987</span>
+              <p class="stat-text">the year Craig Reynolds first set computer boids flying with three simple rules.</p>
+              <span class="stat-cite">Reynolds, SIGGRAPH, 1987</span>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="section rules" id="rules" aria-labelledby="rules-title">
+      <div class="wrap">
+        <div class="section-meta reveal">
+          <span class="section-tag"><span class="num">02</span> The rules</span>
+          <span class="side">Interactive · Boids model, 1987</span>
+        </div>
+
+        <div class="rules-head">
+          <div>
+            <p class="kicker reveal">Try it yourself</p>
+            <h2 class="display rules-title reveal" id="rules-title">Three simple rules. <em>One living flock.</em></h2>
+          </div>
+          <div class="rules-intro reveal" style="--delay: 100ms">
+            <p>In 1987, Craig Reynolds taught a computer to fly a flock. Each simulated bird — a “boid” — followed just three local rules.</p>
+            <p><strong>Separation</strong> keeps neighbours from crowding. <strong>Alignment</strong> matches their heading. <strong>Cohesion</strong> pulls each bird toward the group. No boid sees the whole flock. Yet the flock moves as one.</p>
+          </div>
+        </div>
+
+        <div class="sim-layout">
+          <div class="sim-stage reveal" id="sim-stage">
+            <canvas id="boids-canvas" class="sim-canvas" role="img" aria-label="Live simulation of a flock of boids. Use the controls beside it to change the flock's behaviour."></canvas>
+
+            <div class="sim-hud sim-hud-top">
+              <span class="live-pill"><span class="live-dot" aria-hidden="true"></span>Live simulation</span>
+              <span class="sim-count" id="boid-count">180 boids</span>
+            </div>
+
+            <div class="sim-hud sim-hud-bottom">
+              <p class="sim-hint" id="sim-hint">Move your pointer through the flock to play predator.</p>
+              <div class="sim-actions">
+                <button class="sim-btn" id="scatter-btn" type="button">
+                  <svg viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M7 7 2 2m0 0h3.4M2 2v3.4M7 7l5-5m0 0H8.6M12 2v3.4M7 7l-5 5m0 0h3.4M2 12V8.6M7 7l5 5m0 0H8.6M12 12V8.6" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  <span>Scatter</span>
+                </button>
+                <button class="sim-btn" id="pause-btn" type="button" aria-pressed="false">
+                  <svg class="icon-pause" viewBox="0 0 12 12" aria-hidden="true"><rect x="2" y="1.5" width="2.6" height="9" rx=".6" fill="currentColor"/><rect x="7.4" y="1.5" width="2.6" height="9" rx=".6" fill="currentColor"/></svg>
+                  <svg class="icon-play" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 1.8 10.2 6 3 10.2Z" fill="currentColor"/></svg>
+                  <span>Pause</span>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <aside class="sim-panel reveal" style="--delay: 120ms" aria-label="Flock controls">
+            <div class="sim-panel-head">
+              <p class="sim-panel-label">Flock presets</p>
+              <button class="sim-reset" id="reset-btn" type="button">Reset</button>
+            </div>
+
+            <div class="preset-group" role="group" aria-label="Flock presets">
+              <button class="preset is-active" type="button" data-preset="starling" aria-pressed="true">Starling</button>
+              <button class="preset" type="button" data-preset="school" aria-pressed="false">Fish school</button>
+              <button class="preset" type="button" data-preset="drift" aria-pressed="false">Loose drift</button>
+            </div>
+
+            <div class="rule-list">
+              <div class="rule-card rule-sep">
+                <div class="rule-head">
+                  <span class="rule-glyph" aria-hidden="true">1</span>
+                  <div class="rule-copy">
+                    <label for="rule-separation">Separation</label>
+                    <p id="desc-separation">Don’t crowd your neighbours.</p>
+                  </div>
+                  <output class="rule-value" id="val-separation" for="rule-separation">62</output>
+                </div>
+                <input class="rule-slider" type="range" id="rule-separation" data-rule="separation" min="0" max="100" step="1" value="62" aria-describedby="desc-separation">
+              </div>
+
+              <div class="rule-card rule-ali">
+                <div class="rule-head">
+                  <span class="rule-glyph" aria-hidden="true">2</span>
+                  <div class="rule-copy">
+                    <label for="rule-alignment">Alignment</label>
+                    <p id="desc-alignment">Match the heading of those nearby.</p>
+                  </div>
+                  <output class="rule-value" id="val-alignment" for="rule-alignment">68</output>
+                </div>
+                <input class="rule-slider" type="range" id="rule-alignment" data-rule="alignment" min="0" max="100" step="1" value="68" aria-describedby="desc-alignment">
+              </div>
+
+              <div class="rule-card rule-coh">
+                <div class="rule-head">
+                  <span class="rule-glyph" aria-hidden="true">3</span>
+                  <div class="rule-copy">
+                    <label for="rule-cohesion">Cohesion</label>
+                    <p id="desc-cohesion">Drift toward the centre of the group.</p>
+                  </div>
+                  <output class="rule-value" id="val-cohesion" for="rule-cohesion">58</output>
+                </div>
+                <input class="rule-slider" type="range" id="rule-cohesion" data-rule="cohesion" min="0" max="100" step="1" value="58" aria-describedby="desc-cohesion">
+              </div>
+            </div>
+
+            <p class="sim-footnote">Reynolds called these rules collision avoidance, velocity matching and flock centering. Change a slider and watch the shape change. Presets are starting points, not species settings.</p>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="section species" id="species" aria-labelledby="species-title">
+      <div class="wrap">
+        <div class="section-meta reveal">
+          <span class="section-tag"><span class="num">03</span> Three swarms</span>
+          <span class="side">Field guide · Plates I–III</span>
+        </div>
+
+        <div class="species-head">
+          <h2 class="display species-title reveal" id="species-title">Three swarms <em>worth knowing.</em></h2>
+          <p class="species-intro reveal" style="--delay: 100ms">Collective intelligence turns up in feathers, in honey and in light. Each system works in its own way, but all of them rely on local signals — not a central plan.</p>
+        </div>
+
+        <div class="species-grid">
+          <article class="species-card reveal">
+            <figure class="species-figure">
+              <img src="/assets/murmuration.webp" alt="A flowing ribbon of dark starlings across a coral and navy dusk sky." width="720" height="535" loading="lazy" decoding="async">
+              <figcaption class="species-plate">Plate I</figcaption>
+            </figure>
+            <div class="species-body">
+              <div class="species-meta"><span>01 · Flocking</span><span class="latin">Sturnus vulgaris</span></div>
+              <h3 class="species-name">The murmuration</h3>
+              <p>At dusk, starlings gather in flocks that have been estimated at hundreds of thousands of birds. Field reconstructions show that each bird keeps track of roughly six or seven neighbours, however dense the flock becomes. When one turns, the change spreads through the group in a fast wave.</p>
+              <dl class="species-notes">
+                <div><dt>Rule at work</dt><dd>Alignment</dd></div>
+                <div><dt>Watch for</dt><dd>A flock folding like a sheet of silk.</dd></div>
+              </dl>
+            </div>
+          </article>
+
+          <article class="species-card reveal" style="--delay: 110ms">
+            <figure class="species-figure">
+              <img src="/assets/honeybee.webp" alt="A honeybee resting on golden honeycomb cells." width="720" height="535" loading="lazy" decoding="async">
+              <figcaption class="species-plate">Plate II</figcaption>
+            </figure>
+            <div class="species-body">
+              <div class="species-meta"><span>02 · Signalling</span><span class="latin">Apis mellifera</span></div>
+              <h3 class="species-name">The waggle dance</h3>
+              <p>A scout who finds a rich patch of flowers comes home and dances. On the vertical comb, the angle of her straight waggle run from vertical matches the angle of the flowers from the sun. The longer the run, the farther the flight. Other bees read the dance, leave the hive, and find the flowers for themselves.</p>
+              <dl class="species-notes">
+                <div><dt>Rule at work</dt><dd>Signalling</dd></div>
+                <div><dt>Decode it</dt><dd>Angle is direction · duration is distance.</dd></div>
+              </dl>
+            </div>
+          </article>
+
+          <article class="species-card reveal" style="--delay: 220ms">
+            <figure class="species-figure">
+              <img src="/assets/fireflies.webp" alt="Glowing fireflies scattered through dark mangrove trees at night." width="720" height="535" loading="lazy" decoding="async">
+              <figcaption class="species-plate">Plate III</figcaption>
+            </figure>
+            <div class="species-body">
+              <div class="species-meta"><span>03 · Synchrony</span><span class="latin">Pteroptyx malaccae</span></div>
+              <h3 class="species-name">The firefly chorus</h3>
+              <p>In Southeast Asian mangroves, males of some synchronous firefly species gather in display trees and flash together. Each insect keeps its own inner rhythm, then shifts that rhythm earlier or later in response to its neighbours’ light. Over time, a whole tree begins to pulse on the same beat.</p>
+              <dl class="species-notes">
+                <div><dt>Rule at work</dt><dd>Entrainment</dd></div>
+                <div><dt>Listen for</dt><dd>A whole tree flashing as one.</dd></div>
+              </dl>
+            </div>
+          </article>
+        </div>
+
+        <div class="sources reveal">
+          <p class="sources-label">Sources &amp; further reading</p>
+          <ul class="sources-list">
+            <li><a href="https://doi.org/10.1073/pnas.0711437105" target="_blank" rel="noopener noreferrer">Ballerini et al. (2008), PNAS</a></li>
+            <li><a href="https://doi.org/10.1371/journal.pone.0179277" target="_blank" rel="noopener noreferrer">Goodenough et al. (2017), PLOS ONE</a></li>
+            <li><a href="https://www.nobelprize.org/uploads/2018/06/frisch-lecture.pdf" target="_blank" rel="noopener noreferrer">von Frisch (1973), Nobel Lecture</a></li>
+            <li><a href="https://doi.org/10.1126/science.159.3821.1319" target="_blank" rel="noopener noreferrer">Buck &amp; Buck (1968), Science</a></li>
+            <li><a href="https://pubmed.ncbi.nlm.nih.gov/12770467/" target="_blank" rel="noopener noreferrer">Moiseff &amp; Copeland (1997)</a></li>
+            <li><a href="https://doi.org/10.1145/37402.37406" target="_blank" rel="noopener noreferrer">Reynolds (1987), SIGGRAPH</a></li>
+            <li><a href="https://doi.org/10.1088/1748-3182/5/3/035005" target="_blank" rel="noopener noreferrer">Whittlesey et al. (2010)</a></li>
+            <li><a href="https://doi.org/10.1073/pnas.1903680116" target="_blank" rel="noopener noreferrer">Fleming et al. (2019), PNAS</a></li>
+            <li><a href="https://doi.org/10.3389/frobt.2020.00036" target="_blank" rel="noopener noreferrer">Schranz et al. (2020)</a></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section notes" id="notes" aria-labelledby="notes-title">
+      <div class="wrap">
+        <div class="section-meta reveal">
+          <span class="section-tag"><span class="num">04</span> Field notes</span>
+          <span class="side">Beyond the flock</span>
+        </div>
+
+        <div class="notes-head">
+          <h2 class="display notes-title reveal" id="notes-title">The same trick, <em>everywhere.</em></h2>
+          <p class="notes-intro reveal" style="--delay: 100ms">Once you notice local rules creating global order, you start to see the pattern in more than birds. Researchers borrow it for robots, energy and traffic.</p>
+        </div>
+
+        <div class="notes-grid">
+          <article class="note-card reveal">
+            <span class="note-tag">A · Robot teams</span>
+            <h3>Small robots, no boss.</h3>
+            <p>Researchers build groups of small robots that map unknown spaces or move material using local rules and limited communication. No central controller tells each unit what to do.</p>
+          </article>
+          <article class="note-card reveal" style="--delay: 100ms">
+            <span class="note-tag">B · Wind farms</span>
+            <h3>Wakes that work together.</h3>
+            <p>A layout inspired by schooling fish suggested that close-packed vertical-axis turbines could raise power density. Separately, field tests show that steering turbine wakes can raise a wind farm’s output.</p>
+          </article>
+          <article class="note-card reveal" style="--delay: 200ms">
+            <span class="note-tag">C · Traffic</span>
+            <h3>Jams from simple rules.</h3>
+            <p>Traffic models show how simple rules followed by individual drivers can create stop-and-go waves. A jam can form with no crash and no bottleneck — just many small reactions in a row.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="closing" aria-labelledby="closing-title">
+      <div class="wrap closing-inner">
+        <p class="eyebrow eyebrow-light reveal"><span class="eyebrow-dot" aria-hidden="true"></span>The takeaway</p>
+        <h2 class="closing-quote reveal" id="closing-title" style="--delay: 80ms">The whole is not in the parts. <em>It is in how they answer each other.</em></h2>
+        <div class="closing-row reveal" style="--delay: 160ms">
+          <a class="btn btn-light" href="#top">
+            Back to the flock
+            <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M8 13.5v-11M3.6 6.9 8 2.5l4.4 4.4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+          <p class="closing-note">Next time you see a flock, a school or a crowd, look for the rules underneath.</p>
+        </div>
+      </div>
+
+      <footer class="site-footer">
+        <div class="wrap footer-inner">
+          <div class="footer-brand">
+            <a class="brand" href="#top" aria-label="SWARM — back to top">
+              <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true">
+                <path d="M3 18.5c4.6-1.2 8-4.7 9.8-10.5 1.2 4.6 4 6.9 8.2 7.1-4.2 1.2-7.5 4.1-9.3 9.4-1.3-3-4.2-4.8-8.7-6Z" fill="currentColor"/>
+                <circle cx="25.5" cy="7" r="2" fill="currentColor"/>
+              </svg>
+              <span>swarm</span>
+            </a>
+            <p>An interactive field guide to collective intelligence.</p>
+          </div>
+          <nav class="footer-nav" aria-label="Footer">
+            <a href="#idea">The idea</a>
+            <a href="#rules">The rules</a>
+            <a href="#species">Species</a>
+            <a href="#notes">Field notes</a>
+          </nav>
+        </div>
+        <div class="wrap footer-fine">
+          <p>Built with vanilla HTML, CSS and JavaScript. Simulations use the boids model after Craig Reynolds, “Flocks, herds and schools: A distributed behavioral model” (1987). No tracking, no accounts, no cookies.</p>
+          <p>© 2026 SWARM · Made to be explored.</p>
+        </div>
+      </footer>
+    </section>
+  </main>
+</body>
+</html>
